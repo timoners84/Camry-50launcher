@@ -1,6 +1,7 @@
 package com.camry50.launcher;
 
 import android.app.*;
+import android.content.Intent;
 import android.os.*;
 import android.graphics.Color;
 import android.view.*;

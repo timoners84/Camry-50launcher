@@ -246,11 +246,10 @@ public class MainActivity extends Activity {
                         Intent.CATEGORY_APP_MUSIC);
                     break;
 
-                case "video":
-                    i = Intent.makeMainSelectorActivity(
-                        Intent.ACTION_MAIN,
-                        Intent.CATEGORY_APP_VIDEO);
-                    break;
+               case "video":
+    i = new Intent(Intent.ACTION_GET_CONTENT);
+    i.setType("video/*");
+    break; 
 
                 case "bluetooth":
                     i = new Intent(
